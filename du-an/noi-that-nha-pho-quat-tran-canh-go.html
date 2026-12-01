@@ -60,6 +60,14 @@ header{position:sticky;top:0;z-index:20;background:rgba(250,248,245,.94);backdro
 .homy{display:flex;align-items:center;gap:6px;color:#0B6B1F;font-weight:800;font-size:13px;line-height:1.1;letter-spacing:.03em}
 .homy img{width:40px;height:40px;object-fit:contain}
 @media(max-width:480px){.homy span{display:none}.homy img{width:32px;height:32px}}
+.tc-modal{position:fixed;inset:0;z-index:999;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:16px}
+.tc-modal.on{display:flex}
+.tc-box{position:relative;background:#fff;border-radius:16px;overflow:hidden;max-width:900px;width:100%;max-height:calc(100vh - 32px);overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.tc-box img{display:block;width:100%;height:auto;max-height:calc(100vh - 140px);object-fit:contain;background:#1d1d1d}
+.tc-body{padding:18px 22px 22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.tc-body b{display:block;color:#0B6B1F;font-size:18px}.tc-body small{color:#555;font-size:14px}
+.tc-go{background:#0B6B1F;color:#fff;font-weight:700;padding:12px 22px;border-radius:999px;white-space:nowrap}
+.tc-x{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:22px;line-height:1;cursor:pointer}
 .menu a:hover{color:var(--brand)}
 .nav .btn{padding:10px 18px;font-size:14px}
 @media(max-width:480px){.logo{font-size:15px;gap:6px;white-space:nowrap}.logo .mark{width:26px;height:23px}.nav .btn{padding:8px 12px;font-size:13px;white-space:nowrap}}
@@ -156,11 +164,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
       <a href="../#du-an">Dự án</a>
       <a href="../#chi-phi">Chi phí</a>
       <a href="../#quy-trinh">Quy trình</a>
+      <a class="tc-open" href="https://homydecor.vn/" target="_blank" rel="noopener">Thi công</a>
       <a href="../video/">Video</a>
       <a href="../#lien-he">Liên hệ</a>
     </nav>
     <div class="nav-r"><a class="btn btn-main" href="tel:0979597679">0979 597 679</a>
-    <a class="homy" href="https://homydecor.vn/" target="_blank" rel="noopener" aria-label="Homy Decor - thi công nội thất"><img src="https://homydecor.vn/wp-content/uploads/2025/10/logo-removebg-preview-3374.png" width="40" height="40" alt="Logo Homy Decor"><span>HOMY<br>DECOR</span></a></div>
+    <a class="homy tc-open" href="https://homydecor.vn/" target="_blank" rel="noopener" aria-label="Homy Decor - thi công nội thất"><img src="https://homydecor.vn/wp-content/uploads/2025/10/logo-removebg-preview-3374.png" width="40" height="40" alt="Logo Homy Decor"><span>HOMY<br>DECOR</span></a></div>
   </div>
 </header>
 <main class="art">
@@ -215,7 +224,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
 <footer>
   <div class="wrap">
     <div><b style="color:var(--ink)">ĐẠI PHÁT DECOR</b><br>Thiết kế · Thi công · Nội thất</div>
-    <div class="homy-f"><a class="homy" href="https://homydecor.vn/" target="_blank" rel="noopener" aria-label="Homy Decor - thi công nội thất"><img src="https://homydecor.vn/wp-content/uploads/2025/10/logo-removebg-preview-3374.png" width="40" height="40" alt="Logo Homy Decor"><span>HOMY<br>DECOR</span></a></div>
+    <div class="homy-f"><a class="homy tc-open" href="https://homydecor.vn/" target="_blank" rel="noopener" aria-label="Homy Decor - thi công nội thất"><img src="https://homydecor.vn/wp-content/uploads/2025/10/logo-removebg-preview-3374.png" width="40" height="40" alt="Logo Homy Decor"><span>HOMY<br>DECOR</span></a></div>
     <div>© 2026 Công ty TNHH Tư vấn Thiết kế Đầu tư Xây dựng Đại Phát</div>
   </div>
 </footer>
@@ -224,5 +233,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
   <a class="f-zalo" href="https://zalo.me/0979597679" target="_blank" rel="noopener" aria-label="Zalo">Zalo</a>
   <a class="f-call" href="tel:0979597679" aria-label="Gọi điện"><svg width="22" height="22" fill="#fff" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></a>
 </div>
+<div class="tc-modal" id="tc-modal" role="dialog" aria-modal="true" aria-label="Thi công nội thất Homy Decor">
+  <div class="tc-box">
+    <button class="tc-x" type="button" aria-label="Đóng">×</button>
+    <img src="https://homydecor.vn/wp-content/uploads/2025/10/sidle-74430.jpg" width="1440" height="602" alt="Homy Decor miễn phí thiết kế 3D nội thất, xưởng sản xuất trực tiếp" loading="lazy">
+    <div class="tc-body"><div><b>HOMY DECOR – Thi công nội thất</b><small>Miễn phí thiết kế 3D khi thi công · Xưởng sản xuất trực tiếp</small></div>
+    <a class="tc-go" href="https://homydecor.vn/" target="_blank" rel="noopener">Xem web thi công Homy Decor →</a></div>
+  </div>
+</div>
+<script>(function(){var m=document.getElementById("tc-modal");document.addEventListener("click",function(e){var a=e.target.closest(".tc-open");if(a){e.preventDefault();m.classList.add("on");return}if(e.target===m||e.target.closest(".tc-x")||e.target.closest(".tc-go"))m.classList.remove("on")});document.addEventListener("keydown",function(e){if(e.key==="Escape")m.classList.remove("on")})})();</script>
 </body>
 </html>
