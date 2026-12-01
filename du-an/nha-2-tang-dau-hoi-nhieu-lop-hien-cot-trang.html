@@ -56,6 +56,10 @@ header{position:sticky;top:0;z-index:20;background:rgba(250,248,245,.94);backdro
 .logo{display:flex;align-items:center;gap:10px;font-size:20px;letter-spacing:.02em;color:#4A403D}
 .logo b{font-weight:800}.logo span{font-weight:400;color:#4A403D}
 .menu{display:flex;gap:28px;font-weight:500;font-size:15px}
+.nav-r{display:flex;align-items:center;gap:12px}
+.homy{display:flex;align-items:center;gap:6px;color:#0B6B1F;font-weight:800;font-size:13px;line-height:1.1;letter-spacing:.03em}
+.homy img{width:40px;height:40px;object-fit:contain}
+@media(max-width:480px){.homy span{display:none}.homy img{width:32px;height:32px}}
 .menu a:hover{color:var(--brand)}
 .nav .btn{padding:10px 18px;font-size:14px}
 @media(max-width:480px){.logo{font-size:15px;gap:6px;white-space:nowrap}.logo .mark{width:26px;height:23px}.nav .btn{padding:8px 12px;font-size:13px;white-space:nowrap}}
@@ -155,7 +159,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
       <a href="../video/">Video</a>
       <a href="../#lien-he">Liên hệ</a>
     </nav>
-    <a class="btn btn-main" href="tel:0979597679">0979 597 679</a>
+    <div class="nav-r"><a class="btn btn-main" href="tel:0979597679">0979 597 679</a>
+    <a class="homy" href="https://homydecor.vn/" target="_blank" rel="noopener" aria-label="Homy Decor - thi công nội thất"><img src="https://homydecor.vn/wp-content/uploads/2025/10/logo-removebg-preview-3374.png" width="40" height="40" alt="Logo Homy Decor"><span>HOMY<br>DECOR</span></a></div>
   </div>
 </header>
 <main class="art">
@@ -207,6 +212,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
 <footer>
   <div class="wrap">
     <div><b style="color:var(--ink)">ĐẠI PHÁT DECOR</b><br>Thiết kế · Thi công · Nội thất</div>
+    <div class="homy-f"><a class="homy" href="https://homydecor.vn/" target="_blank" rel="noopener" aria-label="Homy Decor - thi công nội thất"><img src="https://homydecor.vn/wp-content/uploads/2025/10/logo-removebg-preview-3374.png" width="40" height="40" alt="Logo Homy Decor"><span>HOMY<br>DECOR</span></a></div>
     <div>© 2026 Công ty TNHH Tư vấn Thiết kế Đầu tư Xây dựng Đại Phát</div>
   </div>
 </footer>
