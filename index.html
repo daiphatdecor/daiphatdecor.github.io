@@ -87,13 +87,13 @@ header{position:sticky;top:0;z-index:20;background:rgba(250,248,245,.94);backdro
 .hero .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
 .hero .wrap{position:relative}
 .hero-logos{position:absolute;right:0;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:28px;width:300px}
-.hero-logos a{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:22px 24px;box-shadow:0 14px 40px rgba(0,0,0,.25);transition:transform .2s}
+.hero-logos>*{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:22px 24px;box-shadow:0 14px 40px rgba(0,0,0,.25);transition:transform .2s}
 .hero-logos a:hover{transform:translateY(-3px)}
 .hero-logos b{font-size:24px;line-height:1.05;font-weight:800;letter-spacing:.02em}
 .hero-logos small{display:block;font-size:13px;font-weight:500;color:#555;margin-top:6px;letter-spacing:0}
 .hl-dp b{color:#04757C}.hl-homy b{color:#0B6B1F}
 .hl-homy img{width:64px;height:64px;object-fit:contain}
-@media(max-width:1100px){.hero-logos{position:static;transform:none;flex-direction:row;flex-wrap:wrap;width:auto;gap:14px;margin-top:40px}.hero-logos a{padding:14px 18px}.hero-logos b{font-size:18px}}
+@media(max-width:1100px){.hero-logos{position:static;transform:none;flex-direction:row;flex-wrap:wrap;width:auto;gap:14px;margin-top:40px}.hero-logos>*{padding:14px 18px}.hero-logos b{font-size:18px}}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:64px;max-width:720px}
 .stats b{display:block;font-size:30px;color:var(--brand)}
 .stats small{opacity:.75;font-size:14px}
@@ -178,14 +178,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
       <a href="#du-an">Dự án</a>
       <a href="#chi-phi">Chi phí</a>
       <a href="#quy-trinh">Quy trình</a>
-      <a class="tc-open" href="https://homydecor.vn/" target="_blank" rel="noopener">Thi công</a>
+      <a href="#thi-cong">Thi công</a>
       <a href="cong-trinh/">Công trình</a>
       <a href="kinh-nghiem/">Kinh nghiệm</a>
       <a href="video/">Video</a>
       <a href="#lien-he">Liên hệ</a>
     </nav>
     <div class="nav-r"><a class="btn btn-main" href="tel:0979597679">0979 597 679</a>
-    <a class="homy tc-open" href="https://homydecor.vn/" target="_blank" rel="noopener" aria-label="Homy Decor - thi công nội thất"><img src="https://homydecor.vn/wp-content/uploads/2025/10/logo-removebg-preview-3374.png" width="40" height="40" alt="Logo Homy Decor"><span>HOMY<br>DECOR</span></a></div>
+    <div class="homy"><img src="https://homydecor.vn/wp-content/uploads/2025/10/logo-removebg-preview-3374.png" width="40" height="40" alt="Logo Homy Decor"><span>HOMY<br>DECOR</span></div></div>
   </div>
 </header>
 
@@ -205,10 +205,29 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
     </div>
     <div class="hero-logos">
       <a class="hl-dp" href="https://daiphatdecor.github.io/" aria-label="Đại Phát Decor - thiết kế"><svg width="64" height="56" viewBox="0 0 68 60" aria-hidden="true"><path d="M34 2 4 58h12l18-34z" fill="#04757C"/><path d="M34 2v22l14 26h16z" fill="#039AB2"/><path d="M34 34l-6 11h12z" fill="#039AB2"/></svg><b>ĐẠI PHÁT<br>DECOR<small>Thiết kế kiến trúc, kết cấu</small></b></a>
-      <a class="hl-homy" href="https://homydecor.vn/" target="_blank" rel="noopener" aria-label="Homy Decor - thi công nội thất"><img src="https://homydecor.vn/wp-content/uploads/2025/10/logo-removebg-preview-3374.png" width="64" height="64" alt="Logo Homy Decor"><b>HOMY<br>DECOR<small>Thi công nội thất</small></b></a>
+      <div class="hl-homy"><img src="https://homydecor.vn/wp-content/uploads/2025/10/logo-removebg-preview-3374.png" width="64" height="64" alt="Logo Homy Decor"><b>HOMY<br>DECOR<small>Thi công nội thất</small></b></div>
     </div>
   </div>
 </section>
+
+<!-- DAY-CONG-TRINH: máy tự dựng, đừng sửa tay -->
+<style>
+.ct-day{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;margin-top:28px;padding-bottom:14px}
+.ct-day .proj{flex:0 0 270px;scroll-snap-align:start;transition:.2s}
+.ct-day .proj:hover{box-shadow:var(--shadow)}
+@media(max-width:600px){.ct-day{gap:12px}.ct-day .proj{flex-basis:72%}}
+</style>
+<section id="cong-trinh" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="eyebrow">Nhật ký công trình</div>
+    <h2>Công trình Đại Phát Decor làm cho khách</h2>
+    <p class="lead">Bấm vào từng hình để xem công trình. <a href="cong-trinh/" style="color:var(--brand);font-weight:600">Xem tất cả</a></p>
+    <div class="ct-day">
+      <a class="proj" href="cong-trinh/hoan-thanh-du-an-nha-hang-chay-lanh-garden-quan-2.html"><img class="ph" src="cong-trinh/anh/hoan-thanh-du-an-nha-hang-chay-lanh-garden-quan-2-01.jpg" alt="Hoàn thành dự án Nhà hàng chay Lành Garden - Quận 2" width="600" height="450" loading="lazy" decoding="async"><div class="t"><h3>Hoàn thành dự án Nhà hàng chay Lành Garden - Quận 2</h3><small>Đã hoàn thành · Xem công trình</small></div></a>
+    </div>
+  </div>
+</section>
+<!-- /DAY-CONG-TRINH -->
 
 <section id="dich-vu">
   <div class="wrap">
@@ -302,7 +321,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
     <div class="grid g3" style="margin-top:36px">
       <div class="card"><h3>Thi công nội thất</h3><p>Tủ bếp, phòng ngủ, phòng khách, đồ gỗ theo bản vẽ, lắp đặt tận nơi.</p></div>
       <div class="card"><h3>Hoàn thiện nhà phố</h3><p>Hoàn thiện theo hồ sơ thiết kế, giám sát để công trình làm đúng bản vẽ.</p></div>
-      <div class="card"><h3>Xem dự án thi công</h3><p>Dự án, mẫu tủ bếp, phòng ngủ, phòng khách đã làm.</p><p style="margin-top:16px"><a class="btn btn-main tc-open" href="https://homydecor.vn/" target="_blank" rel="noopener">Xem web thi công</a></p></div>
+      <div class="card"><h3>Xem dự án thi công</h3><p>Dự án, mẫu tủ bếp, phòng ngủ, phòng khách đã làm.</p><p style="margin-top:16px"><a class="btn btn-main" href="#lien-he">Liên hệ thi công</a></p></div>
     </div>
   </div>
 </section>
@@ -381,7 +400,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
         <b>Email:</b> <a href="mailto:daiphatgroup.dpg2018@gmail.com">daiphatgroup.dpg2018@gmail.com</a></p>
         <p style="margin-top:22px;font-size:16px"><b>Xưởng thi công Homy Decor:</b> Số 175 Đường Võ Thị Liễu, P. An Phú Đông, Q.12, TP.HCM<br>
         <b>Hotline:</b> <a href="tel:0938901129">0938 901 129</a> · <b>Email:</b> <a href="mailto:ngan.duc.nguyen@gmail.com">ngan.duc.nguyen@gmail.com</a><br>
-        <b>Website:</b> <a href="https://homydecor.vn/" target="_blank" rel="noopener">www.homydecor.vn</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=HomyDecor%2C+175+V%C3%B5+Th%E1%BB%8B+Li%E1%BB%85u%2C+An+Ph%C3%BA+%C4%90%C3%B4ng%2C+Qu%E1%BA%ADn+12" target="_blank" rel="noopener">Chỉ đường Google Maps</a></p>
+        <b>Website:</b> www.homydecor.vn · <a href="https://www.google.com/maps/search/?api=1&amp;query=HomyDecor%2C+175+V%C3%B5+Th%E1%BB%8B+Li%E1%BB%85u%2C+An+Ph%C3%BA+%C4%90%C3%B4ng%2C+Qu%E1%BA%ADn+12" target="_blank" rel="noopener">Chỉ đường Google Maps</a></p>
         <iframe title="Bản đồ xưởng thi công Homy Decor" src="https://maps.google.com/maps?q=HomyDecor%2C+175+V%C3%B5+Th%E1%BB%8B+Li%E1%BB%85u%2C+An+Ph%C3%BA+%C4%90%C3%B4ng%2C+Qu%E1%BA%ADn+12&amp;z=16&amp;output=embed" style="margin-top:14px;width:100%;height:220px;border:0;border-radius:12px" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
       <form onsubmit="event.preventDefault();var f=this;var m='Chào Đại Phát Decor, tôi là '+f.ten.value+' ('+f.sdt.value+'). Cần: '+f.loai.value+'. '+f.nd.value;window.open('https://zalo.me/0979597679','_blank');navigator.clipboard&&navigator.clipboard.writeText(m).catch(function(){});f.querySelector('button').textContent='Đã chép nội dung, dán vào Zalo nhé';">
@@ -398,8 +417,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
 </main>
 <footer>
   <div class="wrap">
-    <div><b style="color:var(--ink)">ĐẠI PHÁT DECOR</b><br>Thiết kế · <a class="tc-open" href="https://homydecor.vn/" target="_blank" rel="noopener">Thi công</a> · Nội thất</div>
-    <div class="homy-f"><a class="homy tc-open" href="https://homydecor.vn/" target="_blank" rel="noopener" aria-label="Homy Decor - thi công nội thất"><img src="https://homydecor.vn/wp-content/uploads/2025/10/logo-removebg-preview-3374.png" width="40" height="40" alt="Logo Homy Decor"><span>HOMY<br>DECOR</span></a></div>
+    <div><b style="color:var(--ink)">ĐẠI PHÁT DECOR</b><br>Thiết kế · <a href="#thi-cong">Thi công</a> · Nội thất</div>
+    <div class="homy-f"><div class="homy"><img src="https://homydecor.vn/wp-content/uploads/2025/10/logo-removebg-preview-3374.png" width="40" height="40" alt="Logo Homy Decor"><span>HOMY<br>DECOR</span></div></div>
     <div>© 2026 Đại Phát Decor</div>
   </div>
 </footer>
@@ -409,15 +428,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
   <a class="f-call" href="tel:0979597679" aria-label="Gọi điện"><svg width="22" height="22" fill="#fff" viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></a>
 </div>
 
-<div class="tc-modal" id="tc-modal" role="dialog" aria-modal="true" aria-label="Thi công nội thất Homy Decor">
-  <div class="tc-box">
-    <button class="tc-x" type="button" aria-label="Đóng">×</button>
-    <img src="https://homydecor.vn/wp-content/uploads/2025/10/sidle-74430.jpg" width="1440" height="602" alt="Homy Decor miễn phí thiết kế 3D nội thất, xưởng sản xuất trực tiếp" loading="lazy">
-    <div class="tc-body"><div><b>HOMY DECOR – Thi công nội thất</b><small>Miễn phí thiết kế 3D khi thi công · Xưởng sản xuất trực tiếp</small></div>
-    <a class="tc-go" href="https://homydecor.vn/" target="_blank" rel="noopener">Xem web thi công Homy Decor →</a></div>
-  </div>
-</div>
-<script>(function(){var m=document.getElementById("tc-modal");document.addEventListener("click",function(e){var a=e.target.closest(".tc-open");if(a){e.preventDefault();m.classList.add("on");return}if(e.target===m||e.target.closest(".tc-x")||e.target.closest(".tc-go"))m.classList.remove("on")});document.addEventListener("keydown",function(e){if(e.key==="Escape")m.classList.remove("on")})})();</script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5ff9a3a06c874ee69df1b28ae75de6b5"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
